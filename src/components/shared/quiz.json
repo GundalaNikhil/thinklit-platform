@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_shared_quizzes",
+  "info": {
+    "displayName": "quiz",
+    "icon": "lightbulb"
+  },
+  "options": {},
+  "attributes": {
+    "question": {
+      "type": "string"
+    },
+    "options": {
+      "type": "json"
+    },
+    "correct_answer": {
+      "type": "string"
+    },
+    "explanation": {
+      "type": "richtext"
+    }
+  },
+  "config": {}
+}

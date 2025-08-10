@@ -1,0 +1,14 @@
+{
+  "collectionName": "components_shared_code_examples",
+  "info": {
+    "displayName": "code_example",
+    "icon": "code"
+  },
+  "options": {},
+  "attributes": {
+    "code": {
+      "type": "richtext"
+    }
+  },
+  "config": {}
+}

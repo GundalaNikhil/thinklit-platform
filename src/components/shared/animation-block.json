@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_shared_animation_blocks",
+  "info": {
+    "displayName": "animation_block"
+  },
+  "options": {},
+  "attributes": {
+    "animation_code": {
+      "type": "richtext"
+    }
+  },
+  "config": {}
+}
